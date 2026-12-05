@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Music Assistant Community APT Repository</title>
+    <style>
+      body {
+        max-width: 760px;
+        margin: 4rem auto;
+        padding: 0 1.25rem;
+        font:
+          16px/1.6 system-ui,
+          sans-serif;
+        color: #202124;
+      }
+
+      code {
+        background: #f1f3f4;
+        border-radius: 4px;
+        padding: 0.15rem 0.3rem;
+      }
+
+      .notice {
+        border-left: 4px solid var(--notice-color);
+        padding: 0.75rem 1rem;
+        background: var(--notice-accent);
+        color: contrast-color(var(--notice-accent));
+      }
+
+      .notice::before {
+        content: var(--notice-icon);
+        color: var(--notice-color);
+        display: block;
+        margin-bottom: 1rem;
+        font-weight: bold;
+      }
+
+      .warning {
+        --notice-color: #b7791f;
+        --notice-accent: #fffaf0;
+        --notice-icon: "⚠️ Warning";
+      }
+
+      .note {
+        --notice-color: #1269d9;
+        --notice-accent: #f0f6ff;
+        --notice-icon: "ℹ️ Notice";
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Music Assistant Community APT Repository</h1>
+    <p>
+      This is an unofficial community-maintained APT repository that republishes
+      the Linux Debian packages published by
+      <a href="https://github.com/music-assistant/desktop-app"
+        >Music Assistant Desktop</a
+      >.
+    </p>
+    <p class="notice note">
+      This repository is not affiliated with, endorsed by, or supported by the
+      Music Assistant project. Upstream application binaries are distributed
+      without modification.
+    </p>
+    <h2>Supported architectures</h2>
+    <p><code>amd64</code> and <code>arm64</code>.</p>
+    <h2>Repository key</h2>
+    <p>
+      Download <a href="./public.key">the repository signing key</a>. Verify its
+      fingerprint against the fingerprint published in this project's source
+      repository before trusting it.
+    </p>
+    <h2>Source code and installation</h2>
+    <p>
+      See the project's GitHub repository for the
+      <a
+        href="https://github.com/strniko/apt-sources/blob/main/README.md#installation"
+        >current installation instructions</a
+      >
+      signing-key fingerprint, and build history.
+    </p>
+    <p class="notice warning">
+      This repo is supposed to be viewed as a private project that just so
+      happens to be able to be used by the general public. I do not guarantee
+      that any of this is working or secure. Any part of this implementation may
+      change or cease to exist at any point in time and possibly unannounced. I
+      do not, have never and do not plan on providing any kind of warranty for
+      this project. If you do use this, be aware, that you do so at your own
+      risk.
+    </p>
+    <p>
+      Repository metadata: <a href="./dists/stable/InRelease">InRelease</a>.
+    </p>
+  </body>
+</html>

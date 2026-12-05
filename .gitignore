@@ -1,0 +1,6 @@
+public/
+*.deb
+*.asc
+*.gpg
+
+.vscode/
