@@ -110,6 +110,11 @@ apt-ftparchive -c "$WORK_DIR/apt-ftparchive.conf" release \
 
 log "Importing repository signing key"
 printf '%s' "$APT_SIGNING_KEY" | gpg --batch --import
+
+log "Inspecting imported signing key"
+gpg --batch --list-secret-keys --keyid-format LONG
+gpg --batch --with-colons --list-secret-keys "$APT_SIGNING_FINGERPRINT"
+
 gpg --batch --export --armor "$APT_SIGNING_FINGERPRINT" > "$PUBLIC_DIR/public.key"
 gpg --batch --yes --pinentry-mode loopback \
   --passphrase "$APT_SIGNING_KEY_PASSPHRASE" \
