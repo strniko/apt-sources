@@ -35,7 +35,7 @@ release_version="${tag#v}"
 
 log "Upstream release: ${tag}"
 
-declare -A asset_suffix=( [amd64]="_amd64.deb" [arm64]="_aarch64.deb" )
+declare -A asset_suffix=( [amd64]="_amd64.deb" [arm64]="_arm64.deb" )
 declare -A package_seen=()
 
 mkdir -p "$PUBLIC_DIR/pool/main/m/music-assistant-desktop"
