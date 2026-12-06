@@ -29,7 +29,7 @@ filesystem or local server is required.
 
 The easiest way to add this repo to your sources is to run the following command:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/strniko/apt-sources/refs/heads/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/strniko/apt-sources/refs/heads/main/install.sh | bash
 ```
 
 This script automatically configures the APT repository, installs its signing key, updates the package lists, and installs the Music Assistant Companion App.
